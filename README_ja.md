@@ -250,7 +250,7 @@ curl -X POST http://localhost:8787/proxy/myproxy/api/post \
 
 1. Chrome の `chrome://extensions/` を開く
 2. 「デベロッパー モード」を有効にする
-3. 「パッケージ化されていない拡張機能を読み込む」から [ChromeExtension](/Users/nihondo/Library/CloudStorage/Dropbox/Projects.localized/apricot/ChromeExtension) を選ぶ
+3. 「パッケージ化されていない拡張機能を読み込む」から [ChromeExtension](ChromeExtension) を選ぶ
 4. Popup で `apricot URL`、`Proxy ID`、`Channel`、`API Key` を設定する
 5. 投稿先ページを開いた状態で拡張を開き、「投稿」を押す
 
